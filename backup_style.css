@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p, a, input, label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+#calcFop {
+    min-width: 375px;
+    height: 200px;
+    margin: 0 auto;
+}
+
+#larguraFop, #alturaFop {
+    width: 100px;
+    height: 20px;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    margin: 0 auto;
+    background-color: rgb(42, 43, 48);
+    color: white;
+    font-size: 16px;
+}
+
+#texto {
+    background-color: crimson;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+}
+
+/*  CONFIGURAÇÃO DA VERTICAL FOP  */
+
+#verticalFop, #horizontalFop {
+    display: flex;
+    flex-direction: row;
+}
+
+#verticalFop div {
+    min-width: 125px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    align-content: stretch;
+}
+
+#verticalFop p {
+    text-align: right;
+    color: dodgerblue;
+    font-weight: 600;
+}
+
+#verticalFop img {
+    max-width: 125px;
+    display: none;
+    
+}
+
+#textoLargura {
+    text-align: center;
+}
+
+#textoAltura {
+    text-align: right;
+}
+
+/*CONFIGURAÇÃO DA HORIZONTAL FOP*/
+#horizontalFop div {
+    min-width: 125px;
+}
+
+div {
+    border: 1px solid black;
+    min-width: 375px;
+    height: 200px;
+    margin: 0 auto;
+}
+
+#copy p {
+    text-align: center;
+}

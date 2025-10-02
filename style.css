@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+
+.imgfop {
+    max-width: 125px;
+    display: none;  
+}
+
+body {
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(241, 245, 245);
+}
+
+/*CONFIGURAÇÃO DA AREA DE INFORMAÇÕES*/
+.box {
+    min-width: 360px;
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    grid-template-areas: 
+    "head head head head"
+    "div div div div"
+    "areabox areabox areabox areabox"
+    "boxacucar boxacucar boxacucar boxacucar"
+    "boxgordura boxgordura boxgordura boxgordura"
+    "boxsodio boxsodio boxsodio boxsodio"
+    "buttoncalc buttoncalc buttoncalc buttoncalc"
+    "displaytext displaytext displaytext displaytext"
+    ;
+    align-items: center;
+    box-shadow: 3px 3px 6px 0px #cdcfcf;
+}
+
+.box > * {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.head {
+    grid-area: head;
+    font-weight: 600;
+    text-align: center;
+    color: dodgerblue;
+}
+
+.boxinput {
+    margin: 0 auto;
+    padding: 5px;
+    display: grid;
+    grid-area: div;
+    grid-template-areas: 
+    "leftlabel leftinput rightlabel rightinput"
+    ;
+    justify-content: center;
+}
+
+.leftlabel {
+    grid-area: leftlabel;
+    width: 20px;
+    height: 25px;
+    padding-top: 8px;
+    text-align: center;
+    color: dodgerblue;
+    font-weight: 600;
+    justify-self: end;
+}
+
+.leftinput {
+    grid-area: leftinput;
+    width: 125px;
+    border: 2px solid rgb(185, 220, 255);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.rightlabel {
+    grid-area: rightlabel;
+    width: 20px;
+    height: 25px;
+    margin-left: 10px;
+    padding-top: 8px;   
+    text-align: center;
+    color: dodgerblue;
+    font-weight: 600;
+    justify-self: end;
+}
+
+.rightinput {
+    grid-area: rightinput;
+    width: 125px;
+    border: 2px solid rgb(185, 220, 255);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.areabox {
+    grid-area: areabox;
+    width: 150px;
+    height: 30px;
+    margin: 0 auto;
+    padding-top: 6px;
+    color: rgb(39, 39, 39);
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 600;
+    align-self: center;
+}
+
+.box > p {
+    align-self: center;
+}
+
+.boxacucar {
+    margin: 0 auto;
+    grid-area: boxacucar;
+}
+
+.boxgordura {
+    margin: 0 auto;
+    grid-area: boxgordura;
+}
+
+.boxsodio {
+    margin-left: 12px;
+    grid-area: boxsodio;
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+
+.acucarinput {
+    width: 20px;
+    height: 20px;
+    grid-area: acucarinput;
+}
+
+.acucarlabel {
+    grid-area: acucarlabel;
+}
+
+.gordurainput {
+    grid-area: gordurainput;
+    width: 20px;
+    height: 20px;
+}
+
+.gorduralabel {
+    grid-area: gorduralabel;
+}
+
+.sodioinput {
+    grid-area: sodioinput;
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    justify-self: end;
+}
+
+.sodiolabel {
+    grid-area: sodiolabel;
+}
+
+.buttoncalc {
+    grid-area: buttoncalc;
+    width: 150px;
+    height: 40px;
+    margin: 0 auto;
+    border: 0;
+    border-radius: 20px;
+    background-image: radial-gradient(circle, rgb(61, 180, 219), dodgerblue);
+    /*background-color: dodgerblue;*/
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.buttoncalc:active {
+    background-image: radial-gradient(circle, rgb(61, 139, 211) ,rgb(11, 87, 185));
+}
+
+.displaytext {
+    grid-area: displaytext;
+    margin: 0 auto;
+    color: rgb(59, 59, 59);
+    font-weight: 600;  
+}
+
+span {
+    font-weight: 600;
+    color: rgb(226, 53, 10);
+}
+
+/*CONFIGURAÇÃO DA SAIDA DE INFORMAÇÃO*/
+
+/*VERICAL*/
+#verticalFop {
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.vimagem p {
+    text-align: center;
+}
+
+.vtxtaltura {
+    margin-top: 25%;
+    align-self: center;
+    justify-self: end;
+}
+
+.vtxtfonte {
+    margin-left: 5px;
+    margin-bottom: 15px;
+    align-self: self-end;
+}
+
+#verticalFop p {
+    color: dodgerblue;
+    font-weight: 600;
+}
+
+/*HORIZONTAL*/
+#horizontalFop {
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+}
+
+.himagem img{
+    max-width: 260px;
+    max-height: 60px;
+    margin: 0 auto;
+}
+
+.himagem p {
+    text-align: center;
+}
+
+.htxtlargura {
+    align-self: center;
+}
+
+.htxtaltura {
+    margin-top: 45%;
+    align-self: center;
+    justify-self: end;
+}
+
+.htxtfonte {
+    margin-left: 5px;
+    margin-bottom: 13%;
+    align-self: self-end;
+}
+
+#horizontalFop p {
+    color: dodgerblue;
+    font-weight: 600;
+}
+
+/*COPY*/
+
+#copy {
+    margin: 0 auto;
+    padding: 10px;
+}
+
+a {
+    color: dodgerblue;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: rgb(26, 73, 202);
+}
